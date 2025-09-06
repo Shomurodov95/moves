@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  padding: 0;
+  margin: 0;
+
+  box-sizing: border-box;
+}
+#row{
+ width: 96%;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  display: flex; 
+  flex-wrap: wrap ;
+  justify-content: center;
+  gap: 50px;
+}
+.app {
+  margin-left: 3px;
+  margin-right: 10px;
+}
+.nav-wrapper{
+  background-color: cyan;
+  
+}
+#color{
+  color: black;
+}
+.card{
+  width: 350px;
+  height: 380px;
+}
+#img{
+  width: 500px;
+  height: 300px;
+}
+.Year{
+  margin-top: 10px;
+}
+.p{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+#Search{
+  /* border: 1px solid red; */
+  width: 300px;
+display: flex;
+align-items: center;
+gap: 16px;
+}
+#wrap{
+
+  height: 80px;
+  display: flex;
+  gap: 5px;
+}
+#h3{
+  display: flex;
+  left: 0;
+}
+.btn{
+  color: black;
+ background-color: rgb(250, 250, 250);
+  border: 1px solid black;
+}
